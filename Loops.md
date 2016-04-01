@@ -2,8 +2,6 @@
 
 [https://jsbin.com/diciri/edit?js,console](https://jsbin.com/diciri/edit?js,console)
 
-[http://jsbin.com/kalofo/edit?js,console](http://jsbin.com/kalofo/edit?js,console)
-
 [https://jsbin.com/yucopa/edit?js,console](https://jsbin.com/yucopa/edit?js,console)
 
 [https://jsbin.com/baloke/5/edit?js,console](https://jsbin.com/baloke/5/edit?js,console)
